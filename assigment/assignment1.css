@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  width: 100%;
+  overflow: hidden; /* Prevents scrollbars caused by video */
+  position: relative;
+}
+#bg-video {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -1; 
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+}
+
+#fsd {
+  width: min(90%, 350px);
+  margin: 0 auto;
+  padding: 22px 20px;
+  border: 1px solid #d9d9d9;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+#fsd h1 {
+  text-align: center;
+  font-size: 1.6rem;
+  margin: 0 0 20px;
+  color: #222;
+}
+
+#fsd form {
+  display: flex;
+  flex-direction: column;
+}
+
+#fsd label {
+  font-weight: 700;
+  margin: 10px 0 6px;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+#fsd input,
+#fsd select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#fsd input:focus,
+#fsd select:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+#fsd button {
+  margin-top: 15px;
+  padding: 12px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#fsd button:hover {
+  background: linear-gradient(135deg, #0056b3, #004494);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 86, 179, 0.25);
+}
